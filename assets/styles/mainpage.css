@@ -1,0 +1,795 @@
+main {
+  padding: 30px 0 160px;
+}
+
+.first-section {
+  background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0px 4px 6px -4px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  height: 600px;
+}
+
+.first-section-container {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.first-section-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+.first-section-content-text-container {
+  padding: 0 80px;
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  align-items: flex-start;
+  gap: 22px;
+  height: 338px;
+}
+.first-section-top-text {
+  padding: 2.5px 12px;
+  color: #737373;
+  border-radius: 18px;
+  width: 127px;
+  height: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  background-color: #e5e5e5;
+}
+.first-section-content-title {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 60px;
+  color: #171717;
+  letter-spacing: 1.6px;
+}
+.first-section-content-text {
+  font-size: 18px;
+  line-height: 29px;
+  color: #525252;
+  padding-bottom: 10px;
+  letter-spacing: 0.2px;
+}
+
+.first-section-image-container {
+  height: 100%;
+  flex: 1;
+}
+.first-section-image {
+  width: 100%;
+  height: 100%;
+  background-image: url("../images/main-page/1920/header-bags.png");
+  background-size: cover;
+  background-position: center;
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.first-section-content-button {
+  position: relative;
+  padding: 18px 32px 16px;
+  background: #171717;
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0px 4px 6px -4px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  text-align: center;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  width: 224px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  align-items: center;
+}
+
+.first-section-content-button-arrow {
+  background-image: url("../images/common/arrow.svg");
+  width: 14px;
+  height: 12px;
+  background-size: cover;
+  background-position: center;
+}
+
+.first-section-content-button:hover {
+  background: #262626;
+  box-shadow: 0px 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0px 8px 10px -6px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+/* Second Section */
+.second-section {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 0px;
+  margin-top: 32px;
+  gap: 32px;
+}
+
+.second-section-title {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #737373;
+}
+
+.second-section-content {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 0px;
+  gap: 32px;
+}
+
+.second-section-content-brand {
+  width: 160px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.5;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.brand-1,
+.brand-8 {
+  background-image: url("../images/main-page/brands/circle.svg");
+}
+.brand-2 {
+  background-image: url("../images/main-page/brands/e-brand.svg");
+}
+.brand-3 {
+  background-image: url("../images/main-page/brands/flower.svg");
+}
+.brand-4 {
+  background-image: url("../images/main-page/brands/pinterest.svg");
+}
+.brand-5 {
+  background-image: url("../images/main-page/brands/amazon.svg");
+}
+.brand-6 {
+  background-image: url("../images/main-page/brands/ebay.svg");
+}
+.brand-7 {
+  background-image: url("../images/main-page/brands/ball.svg");
+}
+
+.brand-1:hover,
+.brand-8:hover {
+  background-image: url("../images/main-page/brands/circle-hover.svg");
+}
+.brand-2:hover {
+  background-image: url("../images/main-page/brands/e-brand-hover.svg");
+}
+.brand-3:hover {
+  background-image: url("../images/main-page/brands/flower-hover.svg");
+}
+.brand-4:hover {
+  background-image: url("../images/main-page/brands/pinterest-hover.svg");
+}
+.brand-5:hover {
+  background-image: url("../images/main-page/brands/amazon-hover.svg");
+}
+.brand-6:hover {
+  background-image: url("../images/main-page/brands/ebay-hover.svg");
+}
+.brand-7:hover {
+  background-image: url("../images/main-page/brands/ball-hover.svg");
+}
+
+/* Third Section */
+.third-section {
+  padding: 80px 0px 64px;
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+}
+
+.third-section-item {
+  padding: 12px 24px;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.third-section-item:hover:not(.active-item) {
+  background-color: #fafafa;
+}
+.third-section-item:hover:not(.active-item) .third-section-item-text {
+  color: #171717;
+}
+
+.third-section-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 2px solid rgba(212, 212, 212, 1);
+}
+.third-section-dot.first-dot {
+  border: none;
+  background-color: #ffffff;
+}
+
+.third-section-item-text {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  color: #737373;
+}
+.active-item-text {
+  color: #ffffff;
+}
+
+.active-item {
+  background-color: #171717;
+}
+
+/* Fourth Section */
+.fourth-section {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-bottom: 80px;
+}
+.fourth-section-item {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.fourth-section-item-images {
+  width: 352px;
+  height: 352px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-radius: 16px;
+}
+
+.fourth-section-item-image-1 {
+  background-image: url("../images/main-page/1920/bag-1.png");
+}
+.fourth-section-item-image-2 {
+  background-image: url("../images/main-page/1920/bag-2.png");
+}
+.fourth-section-item-image-3 {
+  background-image: url("../images/main-page/1920/bag-3.png");
+}
+.fourth-section-item-image-4 {
+  background-image: url("../images/main-page/1920/bag-4.png");
+}
+
+.fourth-section-item-images-icons-container {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: none;
+}
+
+.fourth-section-item-images-icons {
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 42px;
+  height: 40px;
+}
+
+.fourth-section-item-images-icons.image-heart-icon {
+  background-image: url("../images/main-page/common/image-heart.svg");
+}
+
+.fourth-section-item-images-icons.image-cart-icon {
+  background-image: url("../images/main-page/common/image-cart.svg");
+}
+
+.fourth-section-item-images:hover {
+  box-shadow: 0px 8px 10px -6px rgba(0, 0, 0, 0.1),
+    0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.fourth-section-item-images:hover .fourth-section-item-images-icons-container {
+  display: block;
+}
+
+.fourth-section-item-images-icons.image-heart-icon:hover {
+  background-image: url("../images/main-page/common/image-heart-hover.svg");
+}
+
+.fourth-section-item-images-icons.image-cart-icon:hover {
+  background-image: url("../images/main-page/common/image-cart-hover.svg");
+}
+
+.fourth-section-item-text-container {
+  display: inline-flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 4px;
+}
+.fourth-section-item-text-container .fourth-section-item-title {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+  color: #262626;
+}
+.fourth-section-item-text-container .fourth-section-item-price {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #525252;
+}
+.fourth-section-dots-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 7px;
+}
+.fourth-section-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+.fourth-section-dot.first-dot {
+  border: 1px solid rgba(212, 212, 212, 1);
+  background-color: #171717;
+}
+.fourth-section-dot.second-dot {
+  background-color: #e5e5e5;
+  border: 1px solid rgba(212, 212, 212, 1);
+}
+.fourth-section-dot.third-dot {
+  background-color: #737373;
+  border: 1px solid rgba(212, 212, 212, 1);
+}
+.fourth-section-dot.active-dot {
+  box-shadow: 0px 0px 0px 2px rgba(23, 23, 23, 1);
+  border: 2px solid rgba(255, 255, 255, 1);
+}
+
+/* Fifth Section */
+.fifth-section {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 0px;
+  background: linear-gradient(90deg, #171717 0%, #262626 100%);
+  box-shadow: 0px 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0px 8px 10px -6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  margin-top: 64px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.fifth-section-item {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 31px;
+  color: white;
+}
+
+.fifth-section-item-text-container {
+  display: inline-flex;
+  margin-right: 75px;
+  align-items: center;
+  gap: 12px;
+  animation: scroll 10s linear infinite;
+}
+
+.fifth-section-item-text {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #ffffff;
+  letter-spacing: -0.1px;
+}
+
+.fifth-section-item-tag {
+  background-image: url("../images/common/tag.svg");
+  width: 12px;
+  height: 12px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Add To Bag Section */
+.add-to-bag-section.add-to-bag-section-main-page {
+  background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+}
+.add-to-bag-section-image-container-main-page {
+  background-image: url("../images/main-page/1920/6-section-bag.png");
+  width: 944px;
+  height: 708px;
+}
+.add-to-bag-section-cart-button-icon {
+  background-image: url("../images/common/white-cart.svg");
+}
+
+/* Featured Collections Section */
+.featured-collections-section {
+  padding-top: 145px;
+  width: 100%;
+}
+
+.featured-collections-section-title {
+  height: 40px;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 40px;
+  text-align: center;
+  width: 100%;
+  color: #171717;
+  text-decoration: none;
+}
+.featured-collections-section-content {
+  padding-top: 63px;
+}
+.featured-collections-section-content-item-link {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.featured-collections-section-content-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 485.33px;
+  height: 647.09px;
+  border-radius: 12px;
+  background-image: url("../images/main-page/1920/feature-bag.png");
+  background-size: cover;
+  box-shadow: 0px 8px 10px -6px rgba(0, 0, 0, 0.1),
+    0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+.featured-collections-section-content-item:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 16px;
+}
+
+.featured-collections-section-content-item:hover:after {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.featured-collections-section-content-item-text {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  color: #ffffff;
+  padding-bottom: 6px;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Screen Resolutions */
+
+@media (max-width: 1919px) and (min-width: 1024px) {
+  /* First Section */
+  .first-section-content-text-container {
+    height: 100%;
+    margin-bottom: 3px;
+    line-height: 30px;
+  }
+  .first-section-image {
+    background-image: url("../images/main-page/1024/header-bags.png");
+  }
+
+  /* Second Section */
+  .brand-1,
+  .brand-8 {
+    background-image: url("../images/main-page/brands/circle-qmark.svg");
+  }
+
+  /* Fourth Section */
+  .fourth-section-item-images {
+    width: 224px;
+    height: 224px;
+  }
+  .fourth-section-item-image-1 {
+    background-image: url("../images/main-page/1024/bag-1.png");
+  }
+  .fourth-section-item-image-2 {
+    background-image: url("../images/main-page/1024/bag-2.png");
+  }
+  .fourth-section-item-image-3 {
+    background-image: url("../images/main-page/1024/bag-3.png");
+  }
+  .fourth-section-item-image-4 {
+    background-image: url("../images/main-page/1024/bag-4.png");
+  }
+
+  /* Add To Bag Section */
+
+  .add-to-bag-section-image-container-main-page {
+    background-image: url("../images/main-page/1024/6-section-bag.png");
+    width: 602px;
+    height: 452px;
+  }
+
+  /* Featured Collections */
+  .featured-collections-section-content-item {
+    background-image: url("../images/main-page/1024/feature-bag.png");
+    width: 315px;
+    height: 420px;
+  }
+}
+
+@media (max-width: 1023px) and (min-width: 800px) {
+  /* First Section */
+  .first-section {
+    height: 650px;
+  }
+  .first-section-container {
+    align-items: flex-start;
+  }
+  .first-section-content {
+    align-items: flex-start;
+  }
+
+  .first-section-content-text-container {
+    height: 100%;
+    padding: 20px 0px 0 48px;
+  }
+
+  .first-section-content-title {
+    overflow-wrap: break-word;
+    max-width: 272px;
+  }
+  .first-section-content-title span {
+    display: block;
+  }
+  .first-section-content-text {
+    max-width: 272px;
+    line-height: 30px;
+  }
+  .first-section-image {
+    background-image: url("../images/main-page/800/header-bags.png");
+  }
+
+  /* Second Section */
+  .second-section {
+    padding: 0;
+    margin-top: 46px;
+  }
+  .brand-1,
+  .brand-8 {
+    background-image: url("../images/main-page/brands/circle-800.svg");
+  }
+
+  .brand-1:hover,
+  .brand-8:hover {
+    background-image: url("../images/main-page/brands/circle-800-hover.svg");
+  }
+
+  /* Third Section */
+  .third-section {
+    margin-top: 64px;
+  }
+
+  /* Fourth Section */
+  .fourth-section {
+    flex-wrap: wrap;
+  }
+  .fourth-section-item-images {
+    width: 224px;
+    height: 224px;
+  }
+  .fourth-section-item-image-1 {
+    background-image: url("../images/main-page/800/bag-1.png");
+  }
+  .fourth-section-item-image-2 {
+    background-image: url("../images/main-page/800/bag-2.png");
+  }
+  .fourth-section-item-image-3 {
+    background-image: url("../images/main-page/800/bag-3.png");
+  }
+  .fourth-section-item-image-4 {
+    background-image: url("../images/main-page/800/bag-4.png");
+  }
+
+  /* Add To Bag Section */
+  .add-to-bag-section-image-container-main-page {
+    background-image: url("../images/main-page/800/6-section-bag.png");
+    width: 672px;
+    height: 504px;
+  }
+
+  /* Featured Collections */
+  .featured-collections-section-content-item {
+    background-image: url("../images/main-page/800/feature-bag.png");
+    width: 229px;
+    height: 305px;
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 799px) {
+  /* First Section */
+  main {
+    padding: 0;
+    margin-bottom: 160px;
+  }
+  .first-section {
+    height: 686px;
+    width: 410px;
+    margin-top: 3px;
+  }
+  .first-section-container {
+    align-items: flex-start;
+  }
+  .first-section-content {
+    align-items: flex-start;
+  }
+  .first-section-top-text,
+  .first-section-content-button {
+    display: none;
+  }
+  .first-section-content-text-container {
+    padding: 13px 0px 0 48px;
+  }
+  .first-section-content-title {
+    overflow-wrap: break-word;
+    max-width: 113px;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 45px;
+  }
+  .first-section-content-text {
+    max-width: 108px;
+    line-height: 30px;
+    overflow-wrap: break-word;
+    font-size: 18px;
+    line-height: 29px;
+  }
+  .first-section-content-text span {
+    display: block;
+  }
+  .first-section-image {
+    background-image: url("../images/main-page/450/header-bags.png");
+  }
+
+  /* Second Section */
+  .second-section {
+    padding: 0;
+    margin-top: 83px;
+  }
+  .second-section-content {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 auto;
+    gap: 32px 0px;
+  }
+  .second-section-content-brand {
+    width: 84px;
+  }
+  .brand-1,
+  .brand-8 {
+    background-image: url("../images/main-page/brands/circle-800.svg");
+  }
+
+  .brand-1:hover,
+  .brand-8:hover {
+    background-image: url("../images/main-page/brands/circle-800-hover.svg");
+  }
+
+  /* Third Section */
+  .third-section {
+    margin-top: 41px;
+    gap: 0;
+    position: relative;
+  }
+  .third-section-item {
+    padding: 12px 30px;
+    border-radius: 45px;
+    gap: 0;
+    height: 80px;
+    width: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .third-section-item:not(.third-section-card-1) {
+    margin-left: 32px;
+    width: 187px;
+  }
+  .third-section-card-2,
+  .third-section-card-3 {
+    padding-right: 0;
+  }
+  .third-section-item + .third-section-item {
+    margin-left: -32px;
+  }
+
+  /* Fourth Section */
+  .fourth-section {
+    flex-wrap: wrap;
+    margin-top: 179px;
+    margin-bottom: 0px;
+  }
+  .fourth-section-item-images {
+    width: 418px;
+    height: 418px;
+  }
+  .fourth-section-item-image-1 {
+    background-image: url("../images/main-page/450/bag-1.png");
+  }
+  .fourth-section-item-image-2 {
+    background-image: url("../images/main-page/450/bag-2.png");
+  }
+  .fourth-section-item-image-3 {
+    background-image: url("../images/main-page/450/bag-3.png");
+  }
+  .fourth-section-item-image-4 {
+    background-image: url("../images/main-page/450/bag-4.png");
+  }
+
+  /* Fifth Section */
+  .fifth-section {
+    margin-top: 31px;
+  }
+
+  /* Add To Bag Section */
+  .add-to-bag-section-image-container-main-page {
+    background-image: url("../images/main-page/450/6-section-bag.png");
+    width: 346px;
+    height: 265px;
+  }
+
+  /* Featured Collections */
+  footer {
+    padding: 225px 0px;
+  }
+  .featured-collections-section-content-item {
+    background-image: url("../images/main-page/450/feature-bag.png");
+    width: 410px;
+    height: 557px;
+  }
+  .featured-collections-section {
+    padding-top: 105px;
+  }
+  .featured-collections-section-content-item {
+    margin-left: 3px;
+  }
+}
